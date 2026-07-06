@@ -1,0 +1,15 @@
+# Local environment
+.venv/
+
+# Generated data and artifacts
+data/
+*.parquet
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
