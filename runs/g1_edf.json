@@ -1,0 +1,259 @@
+{
+  "metrics": {
+    "deadline_hit_rate": 0.52,
+    "makespan": 418.0,
+    "total_tardiness": 3749.4
+  },
+  "schedule": [
+    {
+      "finish_hours": 7.7,
+      "id": "n048",
+      "start_hours": 0.0
+    },
+    {
+      "finish_hours": 11.4,
+      "id": "n004",
+      "start_hours": 7.7
+    },
+    {
+      "finish_hours": 19.5,
+      "id": "n024",
+      "start_hours": 11.4
+    },
+    {
+      "finish_hours": 30.8,
+      "id": "n031",
+      "start_hours": 19.5
+    },
+    {
+      "finish_hours": 40.2,
+      "id": "n028",
+      "start_hours": 30.8
+    },
+    {
+      "finish_hours": 49.7,
+      "id": "n033",
+      "start_hours": 40.2
+    },
+    {
+      "finish_hours": 55.1,
+      "id": "n030",
+      "start_hours": 49.7
+    },
+    {
+      "finish_hours": 65.9,
+      "id": "n038",
+      "start_hours": 55.1
+    },
+    {
+      "finish_hours": 78.1,
+      "id": "n022",
+      "start_hours": 65.9
+    },
+    {
+      "finish_hours": 85.9,
+      "id": "n037",
+      "start_hours": 78.1
+    },
+    {
+      "finish_hours": 91.0,
+      "id": "n010",
+      "start_hours": 85.9
+    },
+    {
+      "finish_hours": 100.7,
+      "id": "n032",
+      "start_hours": 91.0
+    },
+    {
+      "finish_hours": 116.6,
+      "id": "n042",
+      "start_hours": 100.7
+    },
+    {
+      "finish_hours": 129.4,
+      "id": "n011",
+      "start_hours": 116.6
+    },
+    {
+      "finish_hours": 142.6,
+      "id": "n043",
+      "start_hours": 129.4
+    },
+    {
+      "finish_hours": 147.6,
+      "id": "n018",
+      "start_hours": 142.6
+    },
+    {
+      "finish_hours": 156.6,
+      "id": "n001",
+      "start_hours": 147.6
+    },
+    {
+      "finish_hours": 170.7,
+      "id": "n016",
+      "start_hours": 156.6
+    },
+    {
+      "finish_hours": 171.5,
+      "id": "n047",
+      "start_hours": 170.7
+    },
+    {
+      "finish_hours": 186.6,
+      "id": "n036",
+      "start_hours": 171.5
+    },
+    {
+      "finish_hours": 200.1,
+      "id": "n035",
+      "start_hours": 186.6
+    },
+    {
+      "finish_hours": 202.4,
+      "id": "n020",
+      "start_hours": 200.1
+    },
+    {
+      "finish_hours": 211.8,
+      "id": "n014",
+      "start_hours": 202.4
+    },
+    {
+      "finish_hours": 220.4,
+      "id": "n015",
+      "start_hours": 211.8
+    },
+    {
+      "finish_hours": 234.5,
+      "id": "n029",
+      "start_hours": 220.4
+    },
+    {
+      "finish_hours": 240.8,
+      "id": "n000",
+      "start_hours": 234.5
+    },
+    {
+      "finish_hours": 242.2,
+      "id": "n003",
+      "start_hours": 240.8
+    },
+    {
+      "finish_hours": 257.9,
+      "id": "n019",
+      "start_hours": 242.2
+    },
+    {
+      "finish_hours": 270.3,
+      "id": "n027",
+      "start_hours": 257.9
+    },
+    {
+      "finish_hours": 281.7,
+      "id": "n040",
+      "start_hours": 270.3
+    },
+    {
+      "finish_hours": 286.6,
+      "id": "n044",
+      "start_hours": 281.7
+    },
+    {
+      "finish_hours": 297.6,
+      "id": "n005",
+      "start_hours": 286.6
+    },
+    {
+      "finish_hours": 307.2,
+      "id": "n008",
+      "start_hours": 297.6
+    },
+    {
+      "finish_hours": 318.1,
+      "id": "n046",
+      "start_hours": 307.2
+    },
+    {
+      "finish_hours": 321.2,
+      "id": "n049",
+      "start_hours": 318.1
+    },
+    {
+      "finish_hours": 326.6,
+      "id": "n007",
+      "start_hours": 321.2
+    },
+    {
+      "finish_hours": 333.6,
+      "id": "n021",
+      "start_hours": 326.6
+    },
+    {
+      "finish_hours": 340.1,
+      "id": "n045",
+      "start_hours": 333.6
+    },
+    {
+      "finish_hours": 341.5,
+      "id": "n039",
+      "start_hours": 340.1
+    },
+    {
+      "finish_hours": 352.4,
+      "id": "n026",
+      "start_hours": 341.5
+    },
+    {
+      "finish_hours": 359.9,
+      "id": "n009",
+      "start_hours": 352.4
+    },
+    {
+      "finish_hours": 362.8,
+      "id": "n023",
+      "start_hours": 359.9
+    },
+    {
+      "finish_hours": 363.9,
+      "id": "n025",
+      "start_hours": 362.8
+    },
+    {
+      "finish_hours": 365.4,
+      "id": "n002",
+      "start_hours": 363.9
+    },
+    {
+      "finish_hours": 373.0,
+      "id": "n034",
+      "start_hours": 365.4
+    },
+    {
+      "finish_hours": 384.3,
+      "id": "n012",
+      "start_hours": 373.0
+    },
+    {
+      "finish_hours": 394.8,
+      "id": "n041",
+      "start_hours": 384.3
+    },
+    {
+      "finish_hours": 401.9,
+      "id": "n006",
+      "start_hours": 394.8
+    },
+    {
+      "finish_hours": 413.7,
+      "id": "n017",
+      "start_hours": 401.9
+    },
+    {
+      "finish_hours": 418.0,
+      "id": "n013",
+      "start_hours": 413.7
+    }
+  ]
+}
