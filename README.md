@@ -6,7 +6,8 @@ This repository contains the 5-day MLE onboarding warmup projects.
 
 - `p1_pipeline/` - user behavior log data pipeline
 - `p2_scheduler/` - random DAG generator and EDF scheduler
-- `p3_benchmark/` - GNN scheduling benchmark
+- `p3_gnn/` - GNN deadline-miss classifier
+- `p3_benchmark/` - original project three placeholder
 
 ## Project 1: User Behavior Log Data Pipeline
 
@@ -76,3 +77,33 @@ python -m pytest
 ```
 
 The generator writes graph JSON with `meta`, `nodes`, and `edges`. The scheduler writes each node's `start_hours` and `finish_hours` plus `makespan`, `total_tardiness`, and `deadline_hit_rate`. Both CLI commands follow the shared JSON stdout, stderr logging, exit-code, and `--help` conventions.
+
+## Project 3: GNN Deadline-Miss Classifier
+
+Detailed notes: [Docs/p3_gnn.md](Docs/p3_gnn.md)
+
+Prepare the graph dataset:
+
+```bash
+python -m p3_gnn prepare --n-graphs 300 --output data/gnn/
+```
+
+Train on CPU:
+
+```bash
+python -m p3_gnn train --data data/gnn/ --epochs 50 --seed 0 --device cpu --output runs/gnn/seed0
+```
+
+Evaluate a trained model:
+
+```bash
+python -m p3_gnn eval --data data/gnn/ --model runs/gnn/seed0/model.pt --device cpu
+```
+
+Summarize two seed runs:
+
+```bash
+python -m p3_gnn summarize --runs runs/gnn/seed0 runs/gnn/seed1 --output runs/gnn/summary.json
+```
+
+Project three uses six pre-schedule node features: duration, deadline, in-degree, out-degree, predecessor-chain depth, and downstream node count. EDF `start_hours` and `finish_hours` are used only to create labels, never as model inputs, so the features do not leak the answer.

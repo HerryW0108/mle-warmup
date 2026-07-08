@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "test": {
+      "accuracy": 0.883072,
+      "f1": 0.79904
+    },
+    "val": {
+      "accuracy": 0.870453,
+      "f1": 0.780641
+    }
+  },
+  "ddp": false,
+  "device": "cpu",
+  "epochs": 50,
+  "gnn": {
+    "test": {
+      "accuracy": 0.922862,
+      "f1": 0.868217
+    },
+    "val": {
+      "accuracy": 0.921307,
+      "f1": 0.860158
+    }
+  },
+  "ok": true,
+  "output": "runs/gnn/seed0",
+  "seed": 0
+}
