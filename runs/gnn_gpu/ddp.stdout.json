@@ -1,0 +1,1 @@
+{"baseline": {"test": {"accuracy": 0.883072, "f1": 0.79904}, "val": {"accuracy": 0.870453, "f1": 0.780641}}, "ddp": true, "device": "cuda:0", "epochs": 50, "gnn": {"test": {"accuracy": 0.917277, "f1": 0.85697}, "val": {"accuracy": 0.921307, "f1": 0.858478}}, "ok": true, "output": "runs/gnn_gpu/ddp", "seed": 2}
