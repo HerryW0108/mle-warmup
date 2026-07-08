@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "accuracy_mean": 0.883072,
+    "accuracy_std": 0.0,
+    "f1_mean": 0.79904,
+    "f1_std": 0.0
+  },
+  "gnn": {
+    "accuracy_mean": 0.926178,
+    "accuracy_std": 0.003316,
+    "f1_mean": 0.871991,
+    "f1_std": 0.003931
+  },
+  "n_runs": 2,
+  "ok": true,
+  "runs": [
+    "runs/gnn_gpu/seed0",
+    "runs/gnn_gpu/seed1"
+  ]
+}
