@@ -1,0 +1,658 @@
+{
+  "edges": [
+    {
+      "dst": "n003",
+      "src": "n000"
+    },
+    {
+      "dst": "n012",
+      "src": "n000"
+    },
+    {
+      "dst": "n019",
+      "src": "n000"
+    },
+    {
+      "dst": "n027",
+      "src": "n000"
+    },
+    {
+      "dst": "n040",
+      "src": "n000"
+    },
+    {
+      "dst": "n005",
+      "src": "n001"
+    },
+    {
+      "dst": "n013",
+      "src": "n001"
+    },
+    {
+      "dst": "n015",
+      "src": "n001"
+    },
+    {
+      "dst": "n020",
+      "src": "n001"
+    },
+    {
+      "dst": "n034",
+      "src": "n002"
+    },
+    {
+      "dst": "n025",
+      "src": "n007"
+    },
+    {
+      "dst": "n026",
+      "src": "n007"
+    },
+    {
+      "dst": "n007",
+      "src": "n008"
+    },
+    {
+      "dst": "n046",
+      "src": "n008"
+    },
+    {
+      "dst": "n011",
+      "src": "n010"
+    },
+    {
+      "dst": "n017",
+      "src": "n010"
+    },
+    {
+      "dst": "n019",
+      "src": "n010"
+    },
+    {
+      "dst": "n032",
+      "src": "n010"
+    },
+    {
+      "dst": "n042",
+      "src": "n010"
+    },
+    {
+      "dst": "n044",
+      "src": "n010"
+    },
+    {
+      "dst": "n003",
+      "src": "n011"
+    },
+    {
+      "dst": "n017",
+      "src": "n011"
+    },
+    {
+      "dst": "n018",
+      "src": "n011"
+    },
+    {
+      "dst": "n036",
+      "src": "n011"
+    },
+    {
+      "dst": "n043",
+      "src": "n011"
+    },
+    {
+      "dst": "n041",
+      "src": "n012"
+    },
+    {
+      "dst": "n015",
+      "src": "n014"
+    },
+    {
+      "dst": "n040",
+      "src": "n014"
+    },
+    {
+      "dst": "n003",
+      "src": "n015"
+    },
+    {
+      "dst": "n026",
+      "src": "n015"
+    },
+    {
+      "dst": "n027",
+      "src": "n015"
+    },
+    {
+      "dst": "n045",
+      "src": "n015"
+    },
+    {
+      "dst": "n002",
+      "src": "n016"
+    },
+    {
+      "dst": "n036",
+      "src": "n016"
+    },
+    {
+      "dst": "n047",
+      "src": "n016"
+    },
+    {
+      "dst": "n013",
+      "src": "n017"
+    },
+    {
+      "dst": "n001",
+      "src": "n018"
+    },
+    {
+      "dst": "n002",
+      "src": "n018"
+    },
+    {
+      "dst": "n003",
+      "src": "n018"
+    },
+    {
+      "dst": "n005",
+      "src": "n018"
+    },
+    {
+      "dst": "n041",
+      "src": "n018"
+    },
+    {
+      "dst": "n026",
+      "src": "n019"
+    },
+    {
+      "dst": "n027",
+      "src": "n019"
+    },
+    {
+      "dst": "n025",
+      "src": "n021"
+    },
+    {
+      "dst": "n045",
+      "src": "n021"
+    },
+    {
+      "dst": "n005",
+      "src": "n022"
+    },
+    {
+      "dst": "n009",
+      "src": "n022"
+    },
+    {
+      "dst": "n044",
+      "src": "n022"
+    },
+    {
+      "dst": "n025",
+      "src": "n023"
+    },
+    {
+      "dst": "n001",
+      "src": "n024"
+    },
+    {
+      "dst": "n010",
+      "src": "n024"
+    },
+    {
+      "dst": "n020",
+      "src": "n024"
+    },
+    {
+      "dst": "n049",
+      "src": "n024"
+    },
+    {
+      "dst": "n006",
+      "src": "n026"
+    },
+    {
+      "dst": "n034",
+      "src": "n027"
+    },
+    {
+      "dst": "n045",
+      "src": "n027"
+    },
+    {
+      "dst": "n012",
+      "src": "n028"
+    },
+    {
+      "dst": "n021",
+      "src": "n028"
+    },
+    {
+      "dst": "n044",
+      "src": "n028"
+    },
+    {
+      "dst": "n000",
+      "src": "n029"
+    },
+    {
+      "dst": "n008",
+      "src": "n029"
+    },
+    {
+      "dst": "n013",
+      "src": "n029"
+    },
+    {
+      "dst": "n049",
+      "src": "n029"
+    },
+    {
+      "dst": "n026",
+      "src": "n030"
+    },
+    {
+      "dst": "n045",
+      "src": "n030"
+    },
+    {
+      "dst": "n049",
+      "src": "n030"
+    },
+    {
+      "dst": "n007",
+      "src": "n031"
+    },
+    {
+      "dst": "n009",
+      "src": "n031"
+    },
+    {
+      "dst": "n018",
+      "src": "n031"
+    },
+    {
+      "dst": "n034",
+      "src": "n033"
+    },
+    {
+      "dst": "n014",
+      "src": "n035"
+    },
+    {
+      "dst": "n020",
+      "src": "n035"
+    },
+    {
+      "dst": "n041",
+      "src": "n036"
+    },
+    {
+      "dst": "n002",
+      "src": "n038"
+    },
+    {
+      "dst": "n006",
+      "src": "n038"
+    },
+    {
+      "dst": "n013",
+      "src": "n038"
+    },
+    {
+      "dst": "n022",
+      "src": "n038"
+    },
+    {
+      "dst": "n023",
+      "src": "n040"
+    },
+    {
+      "dst": "n044",
+      "src": "n040"
+    },
+    {
+      "dst": "n019",
+      "src": "n042"
+    },
+    {
+      "dst": "n049",
+      "src": "n042"
+    },
+    {
+      "dst": "n025",
+      "src": "n043"
+    },
+    {
+      "dst": "n045",
+      "src": "n043"
+    },
+    {
+      "dst": "n005",
+      "src": "n044"
+    },
+    {
+      "dst": "n009",
+      "src": "n044"
+    },
+    {
+      "dst": "n006",
+      "src": "n046"
+    },
+    {
+      "dst": "n007",
+      "src": "n046"
+    },
+    {
+      "dst": "n013",
+      "src": "n046"
+    },
+    {
+      "dst": "n021",
+      "src": "n046"
+    },
+    {
+      "dst": "n039",
+      "src": "n046"
+    },
+    {
+      "dst": "n049",
+      "src": "n046"
+    },
+    {
+      "dst": "n045",
+      "src": "n047"
+    },
+    {
+      "dst": "n011",
+      "src": "n048"
+    },
+    {
+      "dst": "n012",
+      "src": "n048"
+    },
+    {
+      "dst": "n032",
+      "src": "n048"
+    },
+    {
+      "dst": "n037",
+      "src": "n048"
+    },
+    {
+      "dst": "n046",
+      "src": "n048"
+    },
+    {
+      "dst": "n002",
+      "src": "n049"
+    },
+    {
+      "dst": "n006",
+      "src": "n049"
+    }
+  ],
+  "meta": {
+    "avg_out_degree": 1.8,
+    "n_nodes": 50,
+    "seed": 7,
+    "tightness": 1.5
+  },
+  "nodes": [
+    {
+      "deadline_hours": 79.0,
+      "duration_hours": 6.3,
+      "id": "n000"
+    },
+    {
+      "deadline_hours": 45.4,
+      "duration_hours": 9.0,
+      "id": "n001"
+    },
+    {
+      "deadline_hours": 482.0,
+      "duration_hours": 1.5,
+      "id": "n002"
+    },
+    {
+      "deadline_hours": 82.3,
+      "duration_hours": 1.4,
+      "id": "n003"
+    },
+    {
+      "deadline_hours": 158.0,
+      "duration_hours": 3.7,
+      "id": "n004"
+    },
+    {
+      "deadline_hours": 251.8,
+      "duration_hours": 11.0,
+      "id": "n005"
+    },
+    {
+      "deadline_hours": 547.3,
+      "duration_hours": 7.1,
+      "id": "n006"
+    },
+    {
+      "deadline_hours": 55.5,
+      "duration_hours": 5.4,
+      "id": "n007"
+    },
+    {
+      "deadline_hours": 286.9,
+      "duration_hours": 9.6,
+      "id": "n008"
+    },
+    {
+      "deadline_hours": 347.9,
+      "duration_hours": 7.5,
+      "id": "n009"
+    },
+    {
+      "deadline_hours": 554.5,
+      "duration_hours": 5.1,
+      "id": "n010"
+    },
+    {
+      "deadline_hours": 516.0,
+      "duration_hours": 12.8,
+      "id": "n011"
+    },
+    {
+      "deadline_hours": 543.3,
+      "duration_hours": 11.3,
+      "id": "n012"
+    },
+    {
+      "deadline_hours": 177.7,
+      "duration_hours": 4.3,
+      "id": "n013"
+    },
+    {
+      "deadline_hours": 265.9,
+      "duration_hours": 9.4,
+      "id": "n014"
+    },
+    {
+      "deadline_hours": 230.5,
+      "duration_hours": 8.6,
+      "id": "n015"
+    },
+    {
+      "deadline_hours": 556.0,
+      "duration_hours": 14.1,
+      "id": "n016"
+    },
+    {
+      "deadline_hours": 601.0,
+      "duration_hours": 11.8,
+      "id": "n017"
+    },
+    {
+      "deadline_hours": 98.9,
+      "duration_hours": 5.0,
+      "id": "n018"
+    },
+    {
+      "deadline_hours": 123.4,
+      "duration_hours": 15.7,
+      "id": "n019"
+    },
+    {
+      "deadline_hours": 147.2,
+      "duration_hours": 2.3,
+      "id": "n020"
+    },
+    {
+      "deadline_hours": 151.7,
+      "duration_hours": 7.0,
+      "id": "n021"
+    },
+    {
+      "deadline_hours": 310.4,
+      "duration_hours": 12.2,
+      "id": "n022"
+    },
+    {
+      "deadline_hours": 370.6,
+      "duration_hours": 2.9,
+      "id": "n023"
+    },
+    {
+      "deadline_hours": 170.7,
+      "duration_hours": 8.1,
+      "id": "n024"
+    },
+    {
+      "deadline_hours": 3.7,
+      "duration_hours": 1.1,
+      "id": "n025"
+    },
+    {
+      "deadline_hours": 269.0,
+      "duration_hours": 10.9,
+      "id": "n026"
+    },
+    {
+      "deadline_hours": 239.3,
+      "duration_hours": 12.4,
+      "id": "n027"
+    },
+    {
+      "deadline_hours": 359.2,
+      "duration_hours": 9.4,
+      "id": "n028"
+    },
+    {
+      "deadline_hours": 598.3,
+      "duration_hours": 14.1,
+      "id": "n029"
+    },
+    {
+      "deadline_hours": 434.6,
+      "duration_hours": 5.4,
+      "id": "n030"
+    },
+    {
+      "deadline_hours": 328.7,
+      "duration_hours": 11.3,
+      "id": "n031"
+    },
+    {
+      "deadline_hours": 390.9,
+      "duration_hours": 9.7,
+      "id": "n032"
+    },
+    {
+      "deadline_hours": 427.1,
+      "duration_hours": 9.5,
+      "id": "n033"
+    },
+    {
+      "deadline_hours": 41.0,
+      "duration_hours": 7.6,
+      "id": "n034"
+    },
+    {
+      "deadline_hours": 565.4,
+      "duration_hours": 13.5,
+      "id": "n035"
+    },
+    {
+      "deadline_hours": 492.4,
+      "duration_hours": 15.1,
+      "id": "n036"
+    },
+    {
+      "deadline_hours": 549.3,
+      "duration_hours": 7.8,
+      "id": "n037"
+    },
+    {
+      "deadline_hours": 502.4,
+      "duration_hours": 10.8,
+      "id": "n038"
+    },
+    {
+      "deadline_hours": 246.9,
+      "duration_hours": 1.4,
+      "id": "n039"
+    },
+    {
+      "deadline_hours": 257.0,
+      "duration_hours": 11.4,
+      "id": "n040"
+    },
+    {
+      "deadline_hours": 74.3,
+      "duration_hours": 10.5,
+      "id": "n041"
+    },
+    {
+      "deadline_hours": 403.5,
+      "duration_hours": 15.9,
+      "id": "n042"
+    },
+    {
+      "deadline_hours": 51.4,
+      "duration_hours": 13.2,
+      "id": "n043"
+    },
+    {
+      "deadline_hours": 46.8,
+      "duration_hours": 4.9,
+      "id": "n044"
+    },
+    {
+      "deadline_hours": 136.0,
+      "duration_hours": 6.5,
+      "id": "n045"
+    },
+    {
+      "deadline_hours": 110.9,
+      "duration_hours": 10.9,
+      "id": "n046"
+    },
+    {
+      "deadline_hours": 213.7,
+      "duration_hours": 0.8,
+      "id": "n047"
+    },
+    {
+      "deadline_hours": 40.3,
+      "duration_hours": 7.7,
+      "id": "n048"
+    },
+    {
+      "deadline_hours": 3.2,
+      "duration_hours": 3.1,
+      "id": "n049"
+    }
+  ]
+}

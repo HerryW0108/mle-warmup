@@ -52,3 +52,27 @@ Both CLI commands print exactly one JSON object to stdout. Human-readable errors
 ### Missing `due_at` Policy
 
 Tasks with missing `due_at` are kept. If a task has no usable due date, `completed_late` and `delay_hours` are null. For tasks with valid reschedule payloads, the latest `payload.new_due_at` is used as the effective due date for lateness calculation.
+
+## Project 2: Random DAG Generator and EDF Scheduler
+
+Detailed notes: [Docs/p2_scheduler.md](Docs/p2_scheduler.md)
+
+Generate a random DAG:
+
+```bash
+python -m p2_scheduler gen --n-nodes 50 --avg-out-degree 1.8 --tightness 1.5 --seed 7 --output graphs/g1.json
+```
+
+Run greedy EDF scheduling:
+
+```bash
+python -m p2_scheduler run --graph graphs/g1.json --policy edf --output runs/g1_edf.json
+```
+
+Run tests:
+
+```bash
+python -m pytest
+```
+
+The generator writes graph JSON with `meta`, `nodes`, and `edges`. The scheduler writes each node's `start_hours` and `finish_hours` plus `makespan`, `total_tardiness`, and `deadline_hit_rate`. Both CLI commands follow the shared JSON stdout, stderr logging, exit-code, and `--help` conventions.
