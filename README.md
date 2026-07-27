@@ -1,6 +1,22 @@
 # MLE Warmup
 
-This repository contains the 5-day MLE onboarding warmup projects.
+This repository contains three completed projects from a 5-day MLE onboarding
+warmup:
+
+1. **User behavior log data pipeline** — Built a reproducible CLI pipeline that
+   cleans deliberately dirty CSV/JSONL data, joins users, tasks, and events, and
+   exports a validated, ML-ready task trajectory table in Parquet.
+2. **Random DAG generator and EDF scheduler** — Built a deterministic,
+   seed-driven DAG generator and a single-worker Earliest Deadline First
+   scheduler that respects task dependencies and reports makespan, total
+   tardiness, and deadline hit rate.
+3. **GNN deadline-miss classifier** — Reused the DAG generator and scheduler to
+   create labeled graph data, trained a two-layer GraphSAGE model to predict
+   late tasks, compared it with logistic regression across multiple seeds, and
+   ran both parallel multi-GPU experiments and DDP training.
+
+Together, the projects cover the path from raw-data engineering, through graph
+algorithms and scheduling, to a reproducible graph-machine-learning benchmark.
 
 ## Structure
 
