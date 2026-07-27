@@ -1,7 +1,6 @@
 # MLE Warmup
 
-This repository contains three completed projects from a 5-day MLE onboarding
-warmup:
+This repository contains three completed MLE warmup projects:
 
 1. **User behavior log data pipeline** — Built a reproducible CLI pipeline that
    cleans deliberately dirty CSV/JSONL data, joins users, tasks, and events, and
